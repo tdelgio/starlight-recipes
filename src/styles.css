@@ -7,9 +7,9 @@
 }
 /* Dark mode colors. */
 :root {
-  --sl-color-accent-low: #131e4f;
+  --sl-color-accent-low: #ffffff;
   --sl-color-accent: 000000#;
-  --sl-color-accent-high: #000000;
+  --sl-color-accent-high: #ffffff;
   --sl-color-white: #ffffff;
   --sl-color-gray-1: #eceef2;
   --sl-color-gray-2: #c0c2c7;
